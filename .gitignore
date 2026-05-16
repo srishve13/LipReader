@@ -1,0 +1,11 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.h5
+*.pth
+*.pt
+*.mp4
+*.npy
+dataset/
+data/
